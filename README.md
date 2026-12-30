@@ -6,6 +6,8 @@
 
 ## 选片
 
+- [云上校园 · 4K60 与同机位对照](https://github.com/liuzhiqiang23/shanhai-film-videos/releases/tag/campus-uhd60-v3)
+- [校园航拍 · 配乐版](https://github.com/liuzhiqiang23/shanhai-film-videos/releases/tag/campus-flight-v2)
 - [校园航拍 · 高清版与手机版](https://github.com/liuzhiqiang23/shanhai-film-videos/releases/tag/cucn-flight-v1)
 - [山海、溪山有路、金蟾与青龙等短片](https://github.com/liuzhiqiang23/shanhai-film-videos/releases/tag/v1.0)
 
